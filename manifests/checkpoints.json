@@ -1,0 +1,254 @@
+[
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "image_encoder/config.json",
+  "size": 560,
+  "digest": "9c841dd0314e27141ed01a24df1734e407a95c4a",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "image_encoder/model.safetensors",
+  "size": 2528373448,
+  "digest": "6ca9667da1ca9e0b0f75e46bb030f7e011f44f86cbfb8d5a36590fcd7507b030",
+  "algorithm": "sha256"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "model_index.json",
+  "size": 750,
+  "digest": "620b60492b932bc9df51ee82cc75daf79cce8dd6",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "scheduler/scheduler_config.json",
+  "size": 504,
+  "digest": "e0b7d830ad16d20f9c47c2e8b2932b55a4df1ce4",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "text_encoder/config.json",
+  "size": 746,
+  "digest": "a34c80dc728ab0a61bc5f7e849fad01723f94a01",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "text_encoder/model.safetensors",
+  "size": 492265879,
+  "digest": "79f531155c765c22c89e23328793a2e91a1178070af961c57e2eae5f0509b65b",
+  "algorithm": "sha256"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "text_encoder_2/config.json",
+  "size": 758,
+  "digest": "8f0f26a6056dd0aae0437184a1871eed6006e170",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "text_encoder_2/model.safetensors",
+  "size": 2778702976,
+  "digest": "283bb90f987a133dec11947571aca17692ed32f3fff708441ac8eedcfa4a040e",
+  "algorithm": "sha256"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "tokenizer/merges.txt",
+  "size": 524619,
+  "digest": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "tokenizer/special_tokens_map.json",
+  "size": 472,
+  "digest": "2c2130b544c0c5a72d5d00da071ba130a9800fb2",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "tokenizer/tokenizer_config.json",
+  "size": 737,
+  "digest": "2e8612a429492973fe60635b3f44a28b065cfac0",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "tokenizer/vocab.json",
+  "size": 1059962,
+  "digest": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "tokenizer_2/merges.txt",
+  "size": 524619,
+  "digest": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "tokenizer_2/special_tokens_map.json",
+  "size": 460,
+  "digest": "ae0c5be6f35217e51c4c000fd325d8de0294e99c",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "tokenizer_2/tokenizer_config.json",
+  "size": 725,
+  "digest": "a8438e020c4497a429240d6b89e0bf9a6e2ffa92",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "tokenizer_2/vocab.json",
+  "size": 1059962,
+  "digest": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "unet/config.json",
+  "size": 1939,
+  "digest": "2c2083a6fc3fa5ecac1b7ac07c2783f7bb643eec",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "unet/diffusion_pytorch_model.bin",
+  "size": 11965769774,
+  "digest": "046b775cb9bbc67635fc3b148bb03bfe00496ce2f9ce8488a82fdb388669a521",
+  "algorithm": "sha256"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "unet_encoder/config.json",
+  "size": 1642,
+  "digest": "11aec2bdb7468a5d49122ec46db4a28303ae0d90",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "unet_encoder/diffusion_pytorch_model.safetensors",
+  "size": 10270077736,
+  "digest": "357650fbfb3c7b4d94c1f5fd7664da819ad1ff5a839430484b4ec422d03f710a",
+  "algorithm": "sha256"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "vae/config.json",
+  "size": 659,
+  "digest": "4a3bb2e796869bdfa617fd28162f4087c4f771e3",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "idm",
+  "repo": "yisol/IDM-VTON",
+  "rev": "585a32e74aee241cbc0d0cc3ab21392ca58c916a",
+  "path": "vae/diffusion_pytorch_model.safetensors",
+  "size": 334643268,
+  "digest": "98a14dc6fe8d71c83576f135a87c61a16561c9c080abba418d2cc976ee034f88",
+  "algorithm": "sha256"
+ },
+ {
+  "key": "cat",
+  "repo": "zhengchong/CatVTON",
+  "rev": "2969fcf85fe62f2036605716f0b56f0b81d01d79",
+  "path": "mix-48k-1024/attention/model.safetensors",
+  "size": 198303368,
+  "digest": "a1fc093f1b6744623079e6f4e7313411f524e388c4b7467df1e0e7f577cba23a",
+  "algorithm": "sha256"
+ },
+ {
+  "key": "sd15",
+  "repo": "booksforcharlie/stable-diffusion-inpainting",
+  "rev": "d260cf3646fe94c6d5d70820b77512f836d7cce2",
+  "path": "scheduler/scheduler_config.json",
+  "size": 313,
+  "digest": "3a6a9a51b8ea8eb2b0c55e2811e608f2eca3ffd2",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "sd15",
+  "repo": "booksforcharlie/stable-diffusion-inpainting",
+  "rev": "d260cf3646fe94c6d5d70820b77512f836d7cce2",
+  "path": "unet/config.json",
+  "size": 748,
+  "digest": "432f2ef043de459ffb66e7e49d22131fc596a5d5",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "sd15",
+  "repo": "booksforcharlie/stable-diffusion-inpainting",
+  "rev": "d260cf3646fe94c6d5d70820b77512f836d7cce2",
+  "path": "unet/diffusion_pytorch_model.bin",
+  "size": 3438412325,
+  "digest": "af4e22eecaca7a1c5dd849f51924effdccc1f765141e898c323b775cc80a43b3",
+  "algorithm": "sha256"
+ },
+ {
+  "key": "vae",
+  "repo": "stabilityai/sd-vae-ft-mse",
+  "rev": "31f26fdeee1355a5c34592e401dd41e45d25a493",
+  "path": "config.json",
+  "size": 547,
+  "digest": "0db26717579be63eb0ddbf15b43faa43700dfe5a",
+  "algorithm": "git-sha1"
+ },
+ {
+  "key": "vae",
+  "repo": "stabilityai/sd-vae-ft-mse",
+  "rev": "31f26fdeee1355a5c34592e401dd41e45d25a493",
+  "path": "diffusion_pytorch_model.safetensors",
+  "size": 334643276,
+  "digest": "a1d993488569e928462932c8c38a0760b874d166399b14414135bd9c42df5815",
+  "algorithm": "sha256"
+ }
+]

@@ -1,0 +1,16 @@
+system,rule,m_early,n_total,delta_lower_mae,delta_sleeve_pp
+IDM-VTON,Always Early,2032,2032,0.00253,1.42
+IDM-VTON,Uniform (m=665),665,2032,0.00083,0.47
+IDM-VTON,Tag,665,2032,0.00076,1.41
+IDM-VTON,Uniform (m=914),914,2032,0.00114,0.64
+IDM-VTON,Draw (m=914),914,2032,0.00117,0.54
+IDM-VTON,Auto (tag-free),914,2032,0.00106,1.41
+CatVTON,Always Early,2032,2032,0.00305,-12.10
+CatVTON,Uniform (m=665),665,2032,0.00100,-3.96
+CatVTON,Tag,665,2032,0.00086,-2.23
+CatVTON,Uniform (m=334),334,2032,0.00050,-1.99
+CatVTON,Draw (m=334),334,2032,0.00046,-2.05
+CatVTON,Lengthening-only,334,2032,0.00043,0.59
+CatVTON,Uniform (m=523),523,2032,0.00079,-3.11
+CatVTON,Draw (m=523),523,2032,0.00048,-3.49
+CatVTON,Auto-Lengthening,523,2032,0.00085,0.19

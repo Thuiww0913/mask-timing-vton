@@ -1,0 +1,9 @@
+system,contrast,scope,n_requests,lower_mae_x1000,lower_mae_ci_lo_x1000,lower_mae_ci_hi_x1000,sleeve_pp,sleeve_ci_lo_pp,sleeve_ci_hi_pp
+IDM-VTON,Early - Late,vitonhd_2032,2032,-16.05,-17.05,-15.03,1.52,1.06,2.01
+IDM-VTON,Early - Original,vitonhd_2032,2032,2.53,1.8,3.34,1.42,0.97,1.9
+IDM-VTON,Late - Original,vitonhd_2032,2032,18.58,17.96,19.25,-0.1,-0.21,0.0
+IDM-VTON,Inner early - Inner late,vitonhd_2032,2032,-12.68,-13.61,-11.76,1.37,0.88,1.87
+CatVTON,Early - Late,vitonhd_2032,2032,-12.69,-13.59,-11.78,-12.12,-13.54,-10.7
+CatVTON,Early - Original,vitonhd_2032,2032,3.05,2.32,3.83,-12.1,-13.51,-10.68
+CatVTON,Late - Original,vitonhd_2032,2032,15.74,15.29,16.22,0.03,-0.06,0.11
+CatVTON,Inner early - Inner late,vitonhd_stratified_300_weighted,300,-10.19,-13.16,-6.68,-8.87,-12.61,-5.46

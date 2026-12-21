@@ -1,0 +1,5 @@
+system,population,triggered,metric,n,delta_vs_original
+IDM-VTON,309,143,lower_mae,296,0.0013688203494844806
+IDM-VTON,309,143,product_clip,309,-0.0011814156589384603
+CatVTON,309,83,lower_mae,296,0.0010917041737057672
+CatVTON,309,83,product_clip,309,0.0003163222356135791

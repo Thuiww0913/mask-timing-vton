@@ -1,0 +1,51 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets, generated images, and pretrained weights (never commit)
+data/
+weights/
+checkpoints/
+outputs/
+cache/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+*.npz
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.log
+
+.env
+.env.*
+*.key
+*.pem
+*.ckpt
+private/
+*.tar.gz
+*.zip
+*.csv.tmp
