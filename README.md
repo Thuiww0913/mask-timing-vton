@@ -1,5 +1,8 @@
 # When to Expand the Mask: Timing, Preservation, and Garment Fidelity in Diffusion Virtual Try-On
 
+**Shiwei Tang**, **Jinguang Chen**\*, **Lili Ma**  
+The Shaanxi Key Laboratory of Clothing Intelligence, School of Computer Science, Xi'an Polytechnic University, Xi'an 710048, Shaanxi, China
+
 Code, evaluation manifests, per-request measurements, and summary tables for **"When to Expand the Mask: Timing, Preservation, and Garment Fidelity in Diffusion Virtual Try-On"**.
 
 This repository provides cached paired latent mask switching (Eqs. 1-2), model-aware selective scheduling rules (`Tag`, `Lengthening-only`, and the tag-free `Auto` visual trigger), regional and product evaluation metrics, and CPU scripts that recompute the reported numerical tables from per-request measurements across frozen **IDM-VTON** and **CatVTON** pipelines.
@@ -116,10 +119,11 @@ In compliance with VITON-HD and Dress Code research terms, this repository does 
 ## Citation
 
 ```bibtex
-@misc{masktimingvton2026,
+@misc{tang2026masktiming,
   title  = {When to Expand the Mask: Timing, Preservation, and Garment Fidelity in Diffusion Virtual Try-On},
-  author = {thuiww},
+  author = {Tang, Shiwei and Chen, Jinguang and Ma, Lili},
   year   = {2026},
-  note   = {Code and evaluation release}
+  note   = {Code and evaluation release},
+  url    = {https://github.com/Thuiww0913/mask-timing-vton}
 }
 ```
